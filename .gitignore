@@ -1,0 +1,23 @@
+# 构建产物
+target/
+dist/
+*.class
+*.jar
+!src/main/resources/**/*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.ofd
+*.pdf
+.tmp/

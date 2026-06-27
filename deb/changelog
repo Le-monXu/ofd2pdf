@@ -1,0 +1,7 @@
+ofd2pdf (1.0.0) unstable; urgency=low
+
+  * Initial release ofd2pdf.
+  * GUI + CLI OFD -> PDF converter based on ofdrw.
+  * Tested on UOS (Deepin/Debian) for Loongson 3A6000.
+
+ -- ofd2pdf contributors <dev@example.com>  Mon, 16 Jun 2026 00:00:00 +0800

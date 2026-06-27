@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0.0
+Name=OFD 转 PDF
+GenericName=OFD to PDF Converter
+Comment=基于 ofdrw 的 OFD → PDF 转换工具 (Loongson 3A6000 / UOS)
+Exec=/opt/ofd2pdf/bin/ofd2pdf-gui %F
+Icon=ofd2pdf
+Terminal=false
+Type=Application
+Categories=Office;Utility;TextTools;
+MimeType=application/vnd.ofd;
+Keywords=OFD;PDF;Convert;
+StartupNotify=true
+StartupWMClass=ofd2pdf

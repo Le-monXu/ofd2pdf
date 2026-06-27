@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/vnd.ofd">
+    <comment>OFD (Open Fixed-layout Document)</comment>
+    <comment xml:lang="zh_CN">开放版式文档 (OFD)</comment>
+    <glob pattern="*.ofd"/>
+    <glob pattern="*.OFD"/>
+    <icon name="ofd2pdf"/>
+  </mime-type>
+</mime-info>
